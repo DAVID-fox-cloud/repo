@@ -118,4 +118,23 @@
       }
     }
   ]
+},
+{
+    "name": "Sileo",
+    "version": "2.5.1",
+    "down": "https://github.com/Sileo/Sileo/releases/download/2.5.1/org.coolstar.sileo_2.5.1_iphoneos-arm64.deb",
+    "dev": "Diatrus",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Icon_Sileo.png",
+    "category": "Jailbreaks",
+    "description": "A modern package manager for iOS 11+",
+    "bundleID": "org.coolstar.SileoStore",
+    "screenshots" [
+        "https://getsileo.app/img/comp-dark.png",
+        "https://installsileo.com/sileo-featured.png",
+        "https://onejailbreak.com/site/assets/files/1184/sileo-packages.823x0-is.webp"
+    ],
+    "contact": {
+        "web": "https://getsileo.app/discord",
+        "twitter": "https://x.com/Diatrus"
+    }
 }
